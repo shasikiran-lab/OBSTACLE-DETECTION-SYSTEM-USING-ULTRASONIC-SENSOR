@@ -53,10 +53,64 @@ Step 7: Save Your Work
 
 
 ## Code:
-
+      const int trigPin = 6;
+      const int echoPin = 5;
+      const int redLED = 10;
+      const int blueLED = 9;
+      const int greenLED = 8;
+      
+      long duration;
+      int val;
+      
+      void setup() {
+      pinMode(trigPin, OUTPUT);
+      pinMode(echoPin, INPUT);
+      pinMode(redLED, OUTPUT);
+      pinMode(blueLED, OUTPUT);
+      pinMode(greenLED, OUTPUT);
+      Serial.begin(9600);
+      }
+      
+      void loop() {
+      digitalWrite(trigPin, LOW);
+      delayMicroseconds(2);
+      digitalWrite(trigPin, HIGH);
+      delayMicroseconds(10);
+      digitalWrite(trigPin, LOW);
+      
+      duration = pulseIn(echoPin, HIGH);
+      val = duration * 0.034 / 2;
+        
+      Serial.println(val);
+        
+      if (val <= 100) {
+      digitalWrite(greenLED, HIGH);
+      } 
+      else {
+      digitalWrite(greenLED, LOW);
+      }
+        
+      if (val <= 200) {
+      digitalWrite(blueLED, HIGH);
+      } 
+      else {
+      digitalWrite(blueLED, LOW);
+      }
+        
+      if (val <= 300) {
+      digitalWrite(redLED, HIGH);
+      } 
+      else {
+      digitalWrite(redLED, LOW);
+      }
+        
+      delay(100);
+      }
 
 ## Output:
- 
+ <img width="582" height="610" alt="image" src="https://github.com/user-attachments/assets/bbe51dfa-55fd-481a-b5c6-8f900e7221ea" />
+<img width="339" height="558" alt="image" src="https://github.com/user-attachments/assets/2c5e5dee-8af8-4c2f-9297-7680df7c98c5" />
+
 
 
 ## Result
