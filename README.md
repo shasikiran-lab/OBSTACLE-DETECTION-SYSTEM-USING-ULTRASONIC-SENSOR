@@ -108,8 +108,7 @@ Step 7: Save Your Work
       }
 
 ## Output:
- <img width="582" height="610" alt="image" src="https://github.com/user-attachments/assets/bbe51dfa-55fd-481a-b5c6-8f900e7221ea" />
-<img width="339" height="558" alt="image" src="https://github.com/user-attachments/assets/2c5e5dee-8af8-4c2f-9297-7680df7c98c5" />
+ .<img width="727" height="710" alt="Screenshot 2026-12-26 114236" src="https://github.com/user-attachments/assets/01995bde-e030-4f14-ba4f-905957f856ab" />
 
 
 
